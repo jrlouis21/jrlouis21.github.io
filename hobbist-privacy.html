@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy · Hobbist</title>
+<style>
+:root { color-scheme: light dark; --accent: #b4532a; }
+body { font: 17px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; max-width: 42rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+header { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px solid #8884; padding-bottom: .75rem; margin-bottom: 2rem; }
+header a.brand { font-weight: 700; font-size: 1.3rem; text-decoration: none; color: inherit; }
+nav a { margin-left: 1rem; }
+a { color: var(--accent); }
+h1 { line-height: 1.2; }
+footer { margin-top: 3rem; border-top: 1px solid #8884; padding-top: 1rem; font-size: .9rem; opacity: .8; }
+</style>
+</head>
+<body>
+<header><a class="brand" href="hobbist.html">Hobbist</a><nav><a href="hobbist.html">Home</a></nav></header>
+<main>
+<h1>Privacy policy</h1>
+<p><em>Last updated: December 15, 2026</em></p>
+
+<p>Hobbist is a self-hosted web app for collecting hobby inspiration and tracking project supplies. This policy explains what data Hobbist handles, including data it receives from Pinterest, and what it does with it.</p>
+
+<h2>Who runs Hobbist</h2>
+<p>Hobbist runs on a private server controlled by its owner. There is no central Hobbist service: everything described here stays on that server. The owner of the server is responsible for the data stored on it.</p>
+
+<h2>Data Hobbist stores</h2>
+<ul>
+  <li><strong>Account details</strong>: the name, email address and password hash of each person with an account on the server.</li>
+  <li><strong>Content people add</strong>: images, files, links, notes, boards and supply records.</li>
+  <li><strong>Pinterest connection</strong>: if a person connects Pinterest, the access and refresh tokens Pinterest issues, their Pinterest username (shown so they know which account is connected), and the token expiry time.</li>
+  <li><strong>Imported Pinterest content</strong>: for boards the person chooses to import, the board names, descriptions and sections, and for each pin its image, title, description, alt text, destination link and pin address.</li>
+</ul>
+
+<h2>How Pinterest data is used</h2>
+<ul>
+  <li>Hobbist requests read-only access to Pinterest: <code>boards:read</code>, <code>pins:read</code> and <code>user_accounts:read</code>.</li>
+  <li>It is used only to show the connected person a list of their own boards and to copy the boards they select into their own Hobbist library.</li>
+  <li>Hobbist never posts, edits or deletes anything on Pinterest, and does not access other people's Pinterest accounts.</li>
+  <li>Pinterest data is not used for advertising, profiling, analytics or training machine learning models.</li>
+</ul>
+
+<h2>How data is protected</h2>
+<ul>
+  <li>Pinterest tokens are encrypted (AES-256-GCM) before they are written to the database.</li>
+  <li>All data stays in the owner's own database and file storage. Hobbist contains no analytics, tracking or advertising code.</li>
+</ul>
+
+<h2>Sharing</h2>
+<p>Hobbist does not sell, rent or share personal data or Pinterest data with anyone. The only outside service it talks to for the Pinterest import is Pinterest itself.</p>
+
+<h2>Keeping and deleting data</h2>
+<ul>
+  <li>Choosing <strong>Disconnect</strong> on the Pinterest import page deletes the stored Pinterest tokens immediately. Access can also be revoked from Pinterest's own settings (Security and logins, Apps).</li>
+  <li>Imported boards and pins stay in the person's library until they delete them. Deleting them in Hobbist removes them from the server.</li>
+  <li>To have an account and all its data removed, ask the server's owner.</li>
+</ul>
+
+<h2>Changes</h2>
+<p>If this policy changes, the updated version will be posted on this page with a new date.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy can be sent to the Hobbist owner through <a href="https://github.com/jrlouis21">github.com/jrlouis21</a>.</p>
+</main>
+<footer><a href="hobbist.html">Hobbist</a></footer>
+</body>
+</html>

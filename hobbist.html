@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hobbist</title>
+<meta name="description" content="Hobbist is a self-hosted app for collecting craft and hobby inspiration and tracking project supplies.">
+<style>
+:root { color-scheme: light dark; --accent: #b4532a; }
+body { font: 17px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; max-width: 42rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+header { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px solid #8884; padding-bottom: .75rem; margin-bottom: 2rem; }
+header a.brand { font-weight: 700; font-size: 1.3rem; text-decoration: none; color: inherit; }
+nav a { margin-left: 1rem; }
+a { color: var(--accent); }
+h1 { line-height: 1.2; }
+footer { margin-top: 3rem; border-top: 1px solid #8884; padding-top: 1rem; font-size: .9rem; opacity: .8; }
+</style>
+</head>
+<body>
+<header><a class="brand" href="hobbist.html">Hobbist</a><nav><a href="hobbist-privacy.html">Privacy policy</a></nav></header>
+<main>
+<h1>Hobbist</h1>
+<p>Hobbist is a personal, self-hosted web app for hobbyists and small craft businesses. It keeps inspiration, project files and supplies in one place, on a server the owner runs themselves.</p>
+<h2>What it does</h2>
+<ul>
+  <li><strong>Inspiration library</strong>: save images, files and links, and organize them on boards with sections.</li>
+  <li><strong>Patterns and project files</strong>: keep PDFs, 3D models, embroidery and cutting files alongside notes.</li>
+  <li><strong>Supply inventory</strong>: track quantities, storage locations, costs and low-stock alerts.</li>
+  <li><strong>Pinterest import</strong>: a signed-in person can connect their own Pinterest account and copy the boards they choose, with sections and pins, into their own Hobbist library.</li>
+</ul>
+<h2>How the Pinterest import works</h2>
+<p>Hobbist asks Pinterest for read-only access (<code>boards:read</code>, <code>pins:read</code>, <code>user_accounts:read</code>). It lists the person's boards, they pick which ones to import, and Hobbist copies those boards' sections and pins into their library. Hobbist never creates, edits or deletes anything on Pinterest, and the person can disconnect at any time.</p>
+<p>See the <a href="hobbist-privacy.html">privacy policy</a> for how data is handled.</p>
+</main>
+<footer>Hobbist is a non-commercial personal project. <a href="hobbist-privacy.html">Privacy policy</a></footer>
+</body>
+</html>
